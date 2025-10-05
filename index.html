@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Red de Posteos</title>
+</head>
+<body>
+    <h1>Red de Posteos Simple</h1>
+    <button onclick="getData()"> Ver Posteos</button>
+    
+    
+    <h2> Que estas pensando?</h2>
+    <form onsubmit="event.preventDefault(); postData()" id="postForm">    
+        <label for="title">Titulo:</label>
+        <input type="text" class="inputsForm" id="title" placeholder="Ingresa un titulo" required>
+        <label for="posteo">Comentario:</label>
+        <textarea type="text" class="inputsForm" id="posteo" placeholder="Escribe tu posteo" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+    
+    <ul id="postlist"></ul>
+    <script src="script.js"></script>
+</body>
+</html>
